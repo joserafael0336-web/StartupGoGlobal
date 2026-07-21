@@ -60,4 +60,89 @@ ul {
 .site-header {
     background-color: var(--color-surface);
     border-bottom: 1px solid var(--color-border);
+    padding: var(--space-sm) 0;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+/* Estilo del Logo */
+.logo {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--color-primary-dark);
+}
+
+/* Contenedor del menú */
+.menu {
+    display: flex;
+    gap: var(--space-md);
+}
+.menu a{
+    font-weight: 600;
+    color: var(--color-text-soft);
+    padding: var(--space-xs) 0;
+}
+
+/* Estado de los enlaces Cambio de color cuando acerca el mouse */
+.menu a:hover {
+    color: var(--color-primary);
+}
+
+/* Definir el HERO */
+.hero {
+    padding: var(--space-xl) 0;
+
+}
+
+.hero h2 {
+    margin-top: 0;
+    margin-bottom: var(--space-sm);
+    font-size: 2.5rem;
+    max-width: 700px;
+    color: var(--color-primary-dark);
+}
+
+/* Definir el texto que va dentro del Hero */
+.hero p {
+    margin-top: 0;
+    margin-bottom: var(--space-md);
+    max-width: 680px;
+    color: var(--color-text-soft);
+    font-size: 1.1rem;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+}
+
+.button:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.services {
+    padding: var(--space-lg) 0;
+}
+
+.services h2 {
+    margin-top: 0;
+    margin-bottom: var(--space-md);
+}
+
+.services-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+    box-shadow: var(--shadow-soft);
 }
