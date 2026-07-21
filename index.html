@@ -5,18 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Startup Go Global | Soluciones digitales para empresas</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-    <header>
-        <h1>Startup Go Global</h1>
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Startup Go Global</h1>
+            <nav aria-label="Navegación principal">
+                <ul class="menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
     <main>
         <!--Comentarios-->
@@ -53,26 +56,45 @@
     <section id="contacto">
         <h2>Contacto</h2>
         <p>Cuéntanos que necesita tu empresa y te responderemos lo antes posible</p>
-      <form action="#" method="post"></form>
-        <fieldset>
-            <legend>Solicita información sobre nuestros servicios</legend>
-            <div>
-                <label for="name">Nombre completo </label>
-                <input type="text" id="name" name="name" required>
-            </div>
-            <div>
-                <br
-                <label for="correo">Correo Electrónico</label>
-                <input type="email" id="correo" name="correo" required aria-describedby="ayuda-email">
-                <small id="ayuda-email">Introduce un correo válido, por ejemplo nombre@empresa.com</small>
-            </div>
-            <div>
-                <label for="empresa">Nombre empresa </label>
-                <input type="text" id="empresa" name="empresa" required>
-            </div>
-        </fieldset>
-      </form>  
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Solicita información sobre nuestros servicios</legend>
+                <div>
+                    <label for="name">Nombre completo </label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                    <br>
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" name="correo" required aria-describedby="ayuda-email">
+                    <small id="ayuda-email">Introduce un correo válido, por ejemplo nombre@empresa.com</small>
+                </div>
+                <div>
+                    <label for="empresa">Nombre empresa </label>
+                    <input type="text" id="empresa" name="empresa" required>
+                </div>
+                <div>
+                    <br>
+                    <label for="servicio">Servicio de Interés</label>
+                    <select name="servicio" id="servicio">
+                        <option value="">Selecciona una opción</option>
+                        <option value="maquetacion">Diseño y maquetación Web</option>
+                        <option value="i18n">Internacionalización de contenido</option>
+                        <option value="optimizacion">Optimización y mejora continua</option>
+                    </select>
+                </div>
+                <div>
+                    <br>
+                    <label for="mensaje">Mensaje</label>
+                    <textarea name="mensaje" id="mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit">Enviar solicitud</button>
+            </fieldset>
+        </form>
     </section>
+    <footer>
+        <p>&copy; 2026 StartupGo Global. Todos los derechos reservados.</p>
+    </footer>
 </body>
 
 </html>
