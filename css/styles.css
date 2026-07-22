@@ -46,9 +46,10 @@ ul {
     --radius-sm: 8px;
     --radius-md: 16px;
     --radius-lg: 24px;
+    --radius-pill: 999px;
 
     --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.08);
-
+    
 }
 /* Clase contenedora */
 .container {
@@ -145,4 +146,102 @@ ul {
     padding: var(--space-md);
     margin-bottom: var(--space-md);
     box-shadow: var(--shadow-soft);
+}
+
+.services-card h3{
+    margin-top: 0;
+    margin-bottom: var(--space-sm);
+    color: var(--color-primary-dark);
+}
+
+.services-card p {
+    margin: 0;
+    color: var(--color-text-soft);
+}
+
+.contacto {
+    padding: var(--space-lg) 0 var(--space-xl);
+}
+.contacto h2 {
+    margin-top: 0;
+    margin-bottom: var(--space-sm);
+}
+.contacto p {
+    margin-top: 0;
+    margin-bottom: var(--space-md);
+    color: var(--color-text-soft);
+}
+form {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    box-shadow: var(--shadow-soft);
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+legend {
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+}
+
+form div {
+    margin-bottom: var(--space-md);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font: inherit;
+}
+
+small {
+    display: block;
+    margin-top: var(--space-xs);
+    color: var(--color-text-soft);
+}
+
+button{
+    background-color: var(--color-accent);
+    color: white;
+    border: none;
+    padding:12px 20px;
+    border-radius: var(--radius-sm);
+    font: inherit;
+    font-weight: 700;
+    cursor:pointer;
+}
+
+.button:hover {
+    background-color: #ea580c;
+}
+
+label{
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+.feature-card {
+    position: relative;
+}
+
+.badge {
+    position:absolute;
+    top: 12px;
+    right: 18px;
+    background-color: var(--color-accent);
+    color: white;
+    padding: 6px 10px;
+    border-radius: var(--radius-pill);
+    font-size: 0.8rem;
+    font-weight: 700;
 }
